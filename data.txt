@@ -1,0 +1,4 @@
+program
+algorithm
+structure
+dynamic memory
